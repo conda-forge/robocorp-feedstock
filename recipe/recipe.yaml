@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: robocorp
-  version: "3.2.0"
+  version: "3.2.1"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/r/robocorp/robocorp-${{ version }}.tar.gz
-  sha256: c0841af4eb506a8119757057fe04b5ba98344624568db20fa8249112fe0bab85
+  sha256: c7e4ce29d8cabb49b037c30039d1a34cd492817718804c19f631d7d1653983be
 
 build:
   number: 0
@@ -31,11 +31,10 @@ requirements:
   run:
     - python >=${{ python_min }}
     - robocorp-tasks >=4.1.1,<5.0.0
-    - robocorp-log >=3.1.6,<4.0.0
-    - robocorp-workitems >=1.5.1,<2.0.0
-    - robocorp-vault >=1.4.2,<2.0.0
-    - robocorp-storage >=1.1.1,<2.0.0
-
+    - robocorp-log >=3.1.8,<4.0.0
+    - robocorp-workitems >=1.6.0,<2.0.0
+    - robocorp-vault >=1.5.0,<2.0.0
+    - robocorp-storage >=1.2.0,<2.0.0
 tests:
   - python:
       imports:
